@@ -1,130 +1,85 @@
-# 👋 Hi, I'm Md. Rahat Islam
+<p align="center">
+<img src="./profile-banner.png" width="100%" alt="Md. Rahat Islam - Software Engineering Pixel Art Banner">
+</p>
 
-\<p align="center">
-&#x20; \<img src="./profile-banner.png" width="100%" alt="Md. Rahat Islam - Software Engineering Banner">
-\</p>
+<div align="center">
 
-\<div align="center">
+<!-- Animated typing header -->
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Md.+Rahat+Islam+%F0%9F%91%8B;Software+Engineering+Student+%40+DIU;Aspiring+Software+Engineer;Web+%26+Android+Developer;Learning.+Building.+Improving." alt="Typing SVG" />
+</a>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=25\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Hi%2C+I)'m+Md.+Rahat+Islam+%F0%9F%91%8B;Software+Engineering+Student+%40+DIU;Aspiring+Software+Engineer;Web+%26+Android+Developer;Learning.+Building.+Improving." alt="Typing SVG"> \</a>
+<br/>
 
-\<br>\<br>
+<a href="https://github.com/MdRahatIslam2006">
+<img src="https://komarev.com/ghpvc/?username=MdRahatIslam2006&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views"/>
+</a>
+<a href="https://github.com/MdRahatIslam2006?tab=followers">
+<img src="https://img.shields.io/github/followers/MdRahatIslam2006?style=for-the-badge&color=1d4ed8&label=FOLLOWERS" alt="GitHub followers"/>
+</a>
 
-\<img src="[https://komarev.com/ghpvc/?username=MdRahatIslam2006&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=MdRahatIslam2006\&style=for-the-badge\&color=0e7490\&label=PROFILE+VIEWS)" alt="Profile Views"> \<img src="[https://img.shields.io/github/followers/MdRahatIslam2006?style=for-the-badge&color=1d4ed8&label=FOLLOWERS](https://img.shields.io/github/followers/MdRahatIslam2006?style=for-the-badge\&color=1d4ed8\&label=FOLLOWERS)" alt="Followers">
-
-\<br>\<br>
+<br/><br/>
 
 **Software Engineering Student · Daffodil International University**
 
 *Turning ideas into practical projects, one commit at a time.*
 
-\</div>
+</div>
 
 ---
 
-## 👨‍💻 `whoami` — About Me
+## `whoami` — About Me
 
 ```javascript
 const rahat = {
-  name: "Md. Rahat Islam",
-  username: "MdRahatIslam2006",
-  university: "Daffodil International University",
-  degree: "B.Sc. in Software Engineering",
+name: "Md. Rahat Islam",
+github: "MdRahatIslam2006",
+university: "Daffodil International University",
+degree: "B.Sc. in Software Engineering",
 
-  interests: [
-    "Software Development",
-    "Web Development",
-    "Android Development",
-    "Artificial Intelligence",
-    "Problem Solving"
-  ],
+interests: [
+"Software Development",
+"Web Development",
+"Android Development",
+"Artificial Intelligence",
+"Problem Solving"
+],
 
-  currentlyLearning: [
-    "C Programming",
-    "Java",
-    "Data Structures & Algorithms",
-    "Database Management"
-  ],
+currentlyLearning: [
+"C Programming",
+"Java",
+"Data Structures & Algorithms",
+"Database Management"
+],
 
-  goal: "Become a skilled Software Engineer",
-
-  motto: "Learn consistently. Build thoughtfully. Improve every day."
+goal: "Become a skilled Software Engineer",
+motto: "Learn consistently. Build thoughtfully. Improve every day."
 };
 ```
-
----
 
 ## 🧩 Tech Stack
 
 ### Languages
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=c,java,html,css,js,mysql](https://skillicons.dev/icons?i=c,java,html,css,js,mysql)" alt="Programming Languages"> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=c,java,html,css,js,mysql" alt="Languages"/>
+</p>
 
 ### Frameworks, Platforms & Tools
 
-\<p align="left">   \<img src="[https://skillicons.dev/icons?i=react,tailwind,androidstudio,git,github,vscode](https://skillicons.dev/icons?i=react,tailwind,androidstudio,git,github,vscode)" alt="Frameworks and Tools"> \</p>
+<p>
+<img src="https://skillicons.dev/icons?i=react,tailwind,androidstudio,git,github,vscode" alt="Tools and platforms"/>
+</p>
 
----
+## 🚀 Projects I'm Building
 
-## 🚀 Featured Projects
+| Project | What it does | Technologies |
+|:--|:--|:--|
+| [Image Editor](https://github.com/MdRahatIslam2006/rahat-image-editor-) | A web-based image editor with image editing utilities. | React, Tailwind CSS |
+| [Amar Shop](https://github.com/MdRahatIslam2006/amar---shop) | A simple shopping website project. | HTML |
+| **Offline Crop Disease Identification** | Academic project concept for identifying crop diseases from images without internet access. | Android, Kotlin/Java, ML *(planned)* |
 
-\<div align="center">
-
-\<table>
-\<tr>
-\<td width="50%" valign="top">
-
-### 🖼️ Rahat Image Editor
-
-A web-based image editor designed to make image editing, resizing and downloading simple.
-
-**Tech Stack:** React · Tailwind CSS
-
-\<a href="[https://github.com/MdRahatIslam2006/rahat-image-editor-](https://github.com/MdRahatIslam2006/rahat-image-editor-)">   \<img src="[https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Image Editor Repository"> \</a>
-
-\</td>
-\<td width="50%" valign="top">
-
-### 🛍️ Amar Shop
-
-A shopping website project focused on presenting products through a simple web interface.
-
-**Tech Stack:** HTML · CSS · JavaScript
-
-\<a href="[https://github.com/MdRahatIslam2006/amar---shop](https://github.com/MdRahatIslam2006/amar---shop)">   \<img src="[https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Amar Shop Repository"> \</a>
-
-\</td> \</tr>
-
-\<tr> \<td width="50%" valign="top">
-
-### 🌾 Offline Crop Disease Identification
-
-An academic project concept to identify crop diseases from images and provide solutions without requiring an internet connection.
-
-**Tech Stack:** Android · Kotlin/Java · Machine Learning
-
-\<sub>Status: Planned Academic Project\</sub>
-
-\</td> \<td width="50%" valign="top">
-
-### 💻 More Projects Coming Soon
-
-Exploring new ideas and developing practical software solutions.
-
-**Focus Areas:**
-
-- Web Development
-- Android Applications
-- Artificial Intelligence
-- Problem Solving
-
-\<sub>Stay tuned for upcoming projects!\</sub>
-
-\</td> \</tr> \</table>
-
-\</div>
-
----
+> The third item is an academic project concept; implementation details will be updated as development progresses.
 
 ## 🎯 Currently
 
@@ -132,84 +87,54 @@ Exploring new ideas and developing practical software solutions.
 - 💻 Practicing programming and problem-solving.
 - 📱 Exploring Android application development.
 - 🌐 Improving my web development skills.
-- 🧠 Learning about Artificial Intelligence.
-- 🚀 Building practical projects and improving my coding skills.
-
----
+- 🧠 Learning more about AI and practical software projects.
 
 ## 📊 GitHub Overview
 
-\<div align="center">
+<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=MdRahatIslam2006&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github" alt="Rahat's GitHub stats"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=MdRahatIslam2006&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MdRahatIslam2006\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&icon_color=38BDF8\&text_color=C9D1D9\&rank_icon=github)" alt="Rahat's GitHub Stats">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MdRahatIslam2006&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages"/>
+</div>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MdRahatIslam2006&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=MdRahatIslam2006\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=38BDF8\&text_color=C9D1D9)" alt="Most Used Languages">
-
-\<br>\<br>
-
-\<img width="90%" src="[https://streak-stats.demolab.com?user=MdRahatIslam2006&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&currStreakNum=FFFFFF&sideLabels=C9D1D9&sideNums=FFFFFF&dates=8B949E](https://streak-stats.demolab.com?user=MdRahatIslam2006\&hide_border=true\&background=0D1117\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8\&currStreakNum=FFFFFF\&sideLabels=C9D1D9\&sideNums=FFFFFF\&dates=8B949E)" alt="GitHub Streak">
-
-\</div>
-
----
+<div align="center">
+<img width="90%" src="https://streak-stats.demolab.com?user=MdRahatIslam2006&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E" alt="GitHub streak"/>
+</div>
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
-
-\<img width="100%" src="[https://github-profile-trophy.vercel.app/?username=MdRahatIslam2006&theme=onestar&no-frame=true&no-bg=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=MdRahatIslam2006\&theme=onestar\&no-frame=true\&no-bg=true\&row=1\&column=6)" alt="GitHub Trophies">
-
-\</div>
-
----
+<div align="center">
+<img width="90%" src="https://github-profile-trophy.vercel.app/?username=MdRahatIslam2006&theme=onestar&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub trophies"/>
+</div>
 
 ## 🐍 Contribution Graph
 
-\<div align="center">
-
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake-dark.svg)">   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg)">   \<img src="[https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg)" width="100%" alt="Contribution Snake Animation"> \</picture>
-
-\</div>
-
----
+<div align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg">
+<img alt="Contribution snake animation" src="https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg">
+</picture>
+</div>
 
 ## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/MdRahatIslam2006](https://github.com/MdRahatIslam2006)">   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"> \</a> \<a href="[https://www.linkedin.com/in/md-rahat-islam-bbaa42364/](https://www.linkedin.com/in/md-rahat-islam-bbaa42364/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"> \</a> \<a href="[https://www.facebook.com/profile.php?id=61581192009154](https://www.facebook.com/profile.php?id=61581192009154)">   \<img src="[https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge\&logo=facebook\&logoColor=white)" alt="Facebook"> \</a> \<a href="[https://www.instagram.com/md_rahat_islam_367/](https://www.instagram.com/md_rahat_islam_367/)">   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"> \</a> \<a href="mailto\:mdrahatislam13579\@gmail.com">   \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"> \</a>
+<a href="https://github.com/MdRahatIslam2006">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\<br>\<br>
+<!-- Add your real LinkedIn URL and public contact email when ready. -->
 
-**Let's connect, collaborate and build something great!**
-
-\</div>
-
----
-
-## 🔽 More Builds
-
-\<details>
-&#x20; \<summary>\<b>Explore More of My Learning & Practice\</b>\</summary>
-
-&#x20; \<br>
-
-- C Programming Practice
-- Java Object-Oriented Programming
-- Data Structures & Algorithms
-- Database Management Projects
-- Android Development Experiments
-- Web Development Practice
-- Academic Projects
-
-\</details>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-### ✨ "Great things are built one line of code at a time."
+### ✨ “Great things are built one line of code at a time.”
 
-**Thanks for visiting my profile!** ❤️
+**Thanks for visiting my profile!**
 
-\</div>
+</div>
