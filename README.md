@@ -118,6 +118,11 @@ const rahat = {
   </a>
   <!-- Add your real LinkedIn URL and public contact email when ready. -->
 </div>
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</p>
 
 ---
 
@@ -128,3 +133,8 @@ const rahat = {
 **Thanks for visiting my profile!**
 
 </div>
+<h2 align="center">🐍 My Contribution Graph</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MdRahatIslam2006/MdRahatIslam2006/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</p>
